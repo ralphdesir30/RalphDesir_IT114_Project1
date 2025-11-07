@@ -1,0 +1,16 @@
+R_DEF: Internal format may change without notice
+local
+id action_1
+id action_2
+id action_3
+id action_4
+id action_5
+id action_6
+id action_7
+id main
+id my_toolbar
+id text_main
+layout activity_main
+menu menu_main
+string app_name
+style Theme.MuseumEmployees.NoActionBar

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/action_1"
+        android:title="Display list"
+        android:onClick="onOption1"/>
+    <item android:id="@+id/action_2"
+        android:title="Load list from web file"
+        android:onClick="onOption2"/>
+    <item android:id="@+id/action_3"
+        android:title="Add new employee (assets)"
+        android:onClick="onOption3"/>
+    <item android:id="@+id/action_4"
+        android:title="Show employee details"
+        android:onClick="onOption4"/>
+    <item android:id="@+id/action_5"
+        android:title="Remove an employee"
+        android:onClick="onOption5"/>
+    <item android:id="@+id/action_6"
+        android:title="Geometric avg of salaries"
+        android:onClick="onOption6"/>
+    <item android:id="@+id/action_7"
+        android:title="High-paid employees"
+        android:onClick="onOption7"/>
+</menu>
